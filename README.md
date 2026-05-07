@@ -59,17 +59,20 @@ The main objective of this project is to simulate a real-world e-commerce orderi
 ## Setup Instructions
 
 1. Clone the repository
-2. Import the SQL database file into MySQL Workbench
-3. Configure database credentials in backend files
-4. Install dependencies using:
 
-```bash
+2. Import the SQL database file into MySQL Workbench
+
+3. Configure database credentials in backend files
+
+4. Install dependencies:
+
+```bash id="r5llmq"
 npm install
 ```
 
 5. Start the server:
 
-```bash
+```bash id="s0s6hm"
 node server.js
 ```
 
@@ -81,11 +84,14 @@ node server.js
 * Email Notifications
 * Cloud Deployment
 
-## Contributors
+## License
 
-* Rohan Yadav
-* Team Members
+This project is licensed under the MIT License.
 
-## Academic Project
+Copyright (c) 2026 Rohan Yadav
 
-Developed as a DBMS/Full Stack academic project to demonstrate practical implementation of database management systems and backend integration.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files to use, modify, and distribute the project for educational and personal purposes.
+
+## Author
+
+Developed and maintained by **Rohan Yadav**.
